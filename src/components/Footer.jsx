@@ -1,0 +1,3 @@
+import React from "react";
+import { Link } from 'react-router-dom'; import Logo from './Logo';
+export default function Footer(){return <footer className="footer"><div className="container footer-grid"><div><Logo light/><p>Temukan cerita baru, perluas wawasan, dan mulai bab berikutnya bersama BookLine.</p></div><div><b>Jelajahi</b><Link to="/books">Semua Buku</Link><Link to="/orders">Pesanan Saya</Link></div><div><b>Bantuan</b><a href="mailto:hello@bookline.store">Hubungi Kami</a><span>Senin–Sabtu · 09.00–17.00</span></div></div><div className="container copyright">© {new Date().getFullYear()} BookLine. Made for every curious mind.</div></footer>}
